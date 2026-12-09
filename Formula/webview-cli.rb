@@ -1,8 +1,8 @@
 class WebviewCli < Formula
   desc "Native macOS UIs for CLI AI agents"
   homepage "https://github.com/giannimassi/webview-cli"
-  url "https://github.com/giannimassi/webview-cli/archive/v0.2.0.tar.gz"
-  sha256 "8d508dc8a8412938596ee24fd78101c58dbffaca259b6f94e84c6673649bb584"
+  url "https://github.com/giannimassi/webview-cli/archive/v0.3.0.tar.gz"
+  sha256 "d6c8a6380380f2418d299b5fcb9123b63bea7c4d98e929dbce7976e4eeb3b92c"
   license "MIT"
   head "https://github.com/giannimassi/webview-cli.git", branch: "main"
 
