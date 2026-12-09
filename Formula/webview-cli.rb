@@ -19,7 +19,7 @@ class WebviewCli < Formula
   end
 
   test do
-    output = shell_output("#{bin}/webview-cli --help 2>&1", 3)
+    output = shell_output("#{bin}/webview-cli --help 2>&1")
     assert_match "Usage:", output
   end
 end
