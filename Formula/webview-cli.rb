@@ -7,8 +7,11 @@ class WebviewCli < Formula
   head "https://github.com/giannimassi/webview-cli.git", branch: "main"
 
   depends_on :macos
-  depends_on macos: :monterey
-  depends_on xcode: ["14.0", :build]
+
+  on_macos do
+    depends_on macos: :monterey
+    depends_on xcode: ["14.0", :build]
+  end
 
   def install
     system "make", "build"
